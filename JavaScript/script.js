@@ -425,8 +425,70 @@ function initHeroSlideshow() {
         startAutoPlay();
     }
 
+        // ============================================
+    // 4. INSTAGRAM HIGHLIGHTS CAROUSEL
     // ============================================
-    // 4. HORIZONTAL SCROLL (if using old grid)
+    function initInstagramCarousel() {
+        const track = document.getElementById('igCarouselTrack');
+        const prevBtn = document.getElementById('igPrevBtn');
+        const nextBtn = document.getElementById('igNextBtn');
+
+        if (!track) return;
+
+        // Because Instagram embeds have varying heights, we don't auto-play this one.
+        // We let the user control it.
+        
+        let currentIndex = 0;
+        let isTransitioning = false;
+        
+        // Instagram cards are 328px wide + 2rem gap (32px) = 360px per step
+        const cardWidth = 360; 
+        const transitionDuration = 400;
+
+        function goTo(index, animate = true) {
+            if (isTransitioning) return;
+            
+            // Don't let it scroll past the beginning or end
+            const maxIndex = track.children.length - 1;
+            if (index < 0) index = 0;
+            if (index > maxIndex) index = maxIndex;
+
+            isTransitioning = true;
+            currentIndex = index;
+
+            const offset = -(currentIndex * cardWidth);
+            
+            track.style.transition = animate
+                ? `transform ${transitionDuration}ms cubic-bezier(0.25, 0.46, 0.45, 0.94)`
+                : 'none';
+            track.style.transform = `translateX(${offset}px)`;
+
+            setTimeout(() => {
+                isTransitioning = false;
+            }, transitionDuration + 50);
+        }
+
+        if (nextBtn) {
+            nextBtn.addEventListener('click', () => {
+                // Adjust if  fewer/more cards visible at once
+                if (currentIndex < track.children.length - 2) {
+                    goTo(currentIndex + 1);
+                }
+            });
+        }
+
+        if (prevBtn) {
+            prevBtn.addEventListener('click', () => {
+                goTo(currentIndex - 1);
+            });
+        }
+
+        // Init
+        goTo(0, false);
+    }
+
+    // ============================================
+    // 4. HORIZONTAL SCROLL 
     // ============================================
     function initHorizontalScroll() {
         const scrollContainer = document.querySelector('.athletes-grid');
@@ -685,6 +747,7 @@ function initHeroSlideshow() {
     // ============================================
     initFlipCards();
     initCarousel();
+    initInstagramCarousel();
     initHorizontalScroll();
     initAccordion();
     initCountUp();
