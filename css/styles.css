@@ -1042,6 +1042,59 @@ header.scrolled .logo-img {
     }
 }
 
+/* ============================================
+   INSTAGRAM HIGHLIGHTS CAROUSEL
+   ============================================ */
+
+.instagram-carousel-section {
+    padding: 80px 0 100px;
+    background: var(--color-bg-primary);
+    overflow: hidden;
+}
+
+/* Make sure the header matches the athlete section */
+.instagram-carousel-section .section-header {
+    margin-bottom: 3rem;
+}
+
+/* The wrapper for each Instagram embed */
+.instagram-carousel-section .carousel-card-wrapper {
+    flex: 0 0 328px; /* Instagram's minimum embed width is 326px */
+    width: 328px;
+    background: #FFF; /* Instagram iframes have white backgrounds */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(201, 168, 76, 0.2);
+    transition: transform 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 450px; 
+}
+
+.instagram-carousel-section .carousel-card-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(201, 168, 76, 0.15);
+}
+
+.instagram-carousel-section .instagram-media {
+    min-width: 100% !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    border-radius: 12px !important;
+}
+
+/* Responsive sizing for mobile */
+@media (max-width: 768px) {
+    .instagram-carousel-section .carousel-card-wrapper {
+        flex: 0 0 280px;
+        width: 280px;
+        min-height: 380px;
+    }
+}
+
 /* Who We Are */
 .who-we-are {
     text-align: center;
