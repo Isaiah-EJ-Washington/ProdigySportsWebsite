@@ -106,7 +106,7 @@ function initHeroSlideshow() {
                     { label: "Weight", value: "247 lbs" },
                     { label: "School", value: "Iowa State" },
                     { label: "Class", value: "Senior" },
-                    { label: "Stats", value: "10 tackles, 4 sacks, 1 FF, 4 TFL" }
+                    { label: "Stats", value: "24 TOT, 4 sacks, 1 FF, 5 TFL" }
                 ]
             },
             {
@@ -118,7 +118,7 @@ function initHeroSlideshow() {
                     { label: "Weight", value: "225 lbs" },
                     { label: "School", value: "SMU" },
                     { label: "Class", value: "Junior" },
-                    { label: "Stats", value: "19 tackles, 2.5 sacks, 1 int" }
+                    { label: "Stats", value: "60 TOT, 2.5 SCKS, 1 INT" }
                 ]
             },
             {
@@ -130,7 +130,7 @@ function initHeroSlideshow() {
                     { label: "Weight", value: "301 lbs" },
                     { label: "School", value: "Iowa State" },
                     { label: "Class", value: "Senior" },
-                    { label: "Stats", value: "5 tackles, 1 sack, 10 hurries, 1 TFL" }
+                    { label: "Stats", value: "20 TOT, 1 sack, 12 hurries, 3 TFL" }
                 ]
             },
             {
@@ -166,7 +166,7 @@ function initHeroSlideshow() {
                     { label: "Weight", value: "300 lbs" },
                     { label: "School", value: "Louisville" },
                     { label: "Class", value: "Junior" },
-                    { label: "Stats", value: "12 tackles, 4 TFL" }
+                    { label: "Stats", value: "18 TOT, 2 TFL, 10 Hurries" }
                 ]
             },
             {
@@ -214,7 +214,7 @@ function initHeroSlideshow() {
                     { label: "Weight", value: "158 lbs" },
                     { label: "School", value: "Oklahoma St" },
                     { label: "Class", value: "Junior" },
-                    { label: "Stats", value: "36 REC, 486 YDs, 3 TD" }
+                    { label: "Stats", value: "40 REC, 532 YDs, 3 TD" }
                 ]
             },
             {
@@ -238,7 +238,7 @@ function initHeroSlideshow() {
                     { label: "Weight", value: "227 lbs" },
                     { label: "School", value: "Delaware" },
                     { label: "Class", value: "Senior" },
-                    { label: "Stats", value: "72 tackles, 1 sack, 1 FF, 5 TFLs" }
+                    { label: "Stats", value: "94 TOT, 2 sack, 1 FF, 5 TFLs" }
                 ]
             },
             {
@@ -262,7 +262,7 @@ function initHeroSlideshow() {
                     { label: "Weight", value: "220 lbs" },
                     { label: "School", value: "Bucknell" },
                     { label: "Class", value: "Senior" },
-                    { label: "Stats", value: "65 REC, 769 YDs, 6 TD" }
+                    { label: "Stats", value: "77 REC, 943 YDs, 7 TD" }
                 ]
             },
             {
