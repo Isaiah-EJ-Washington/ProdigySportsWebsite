@@ -281,7 +281,7 @@ function initHeroSlideshow() {
             {
                 name: "Tommy Gregg",
                 info: "North Oldham High School | Forward",
-                img: "images/Tommy_Gregg.PNG",
+                img: "images/Tommy_Gregg.jpg",
                 details: [
                     { label: "Height", value: "6'7\"" },
                     { label: "Weight", value: "195 lbs" },
