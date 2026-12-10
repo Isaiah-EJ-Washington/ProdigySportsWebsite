@@ -276,7 +276,7 @@ function initHeroSlideshow() {
                     { label: "Class", value: "Junior" },
                     { label: "Stats", value: "133/187, 2320 YDS, 21 TD, 330 RUSH YDs, 9 rush TDs" }
                 ]
-            }
+            },
 
             {
                 name: "Tommy Gregg",
