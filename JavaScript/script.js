@@ -277,6 +277,19 @@ function initHeroSlideshow() {
                     { label: "Stats", value: "133/187, 2320 YDS, 21 TD, 330 RUSH YDs, 9 rush TDs" }
                 ]
             }
+
+            {
+                name: "Tommy Gregg",
+                info: "North Oldham High School | Forward",
+                img: "images/Tommy_Gregg.png",
+                details: [
+                    { label: "Height", value: "6'7\"" },
+                    { label: "Weight", value: "195 lbs" },
+                    { label: "School", value: "North Oldham HS" },
+                    { label: "Class", value: "Junior" },
+                    { label: "Stats", value: "19.5 PPG, 7.4 REBs, 2.7 ASTs, 1 BLK" }
+                ]
+            }
         ];
 
         // Build Cards
